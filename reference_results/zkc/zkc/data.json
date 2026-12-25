@@ -1,0 +1,17 @@
+{
+  "name": "zkc",
+  "shape": [
+    34,
+    34
+  ],
+  "classes": [
+    17,
+    17
+  ],
+  "sha256": "4250ab82d25993234270c31813b29c372101c3fbe3a9f16220ff005fb05cd4f5",
+  "labels_sha256": "b649fa45548e9acf0bdad5e34de7ab0d2bcb7c136c4e3b3163452428b6dc1602",
+  "seconds": 4.697220565999942,
+  "dummy": false,
+  "limit": null,
+  "seed": 42
+}
