@@ -1,0 +1,6 @@
+* text=auto
+*.py text eol=lf
+*.docx binary
+*.png binary
+*.npy binary
+*.npz binary

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the original research article when using this reconstruction."
+title: "MEGA clustering and local dashboard"
+type: software
+authors:
+  - family-names: Ibrahim
+    given-names: Mohamed Hamza
+preferred-citation:
+  type: article
+  title: "An exemplar-based clustering using efficient variational message passing"
+  authors:
+    - family-names: Ibrahim
+      given-names: Mohamed Hamza
+    - family-names: Missaoui
+      given-names: Rokia
+  journal: Data Mining and Knowledge Discovery
+  year: 2021
+  volume: 35
+  start: 248
+  end: 289
+  doi: 10.1007/s10618-020-00720-w
