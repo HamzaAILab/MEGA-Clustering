@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the original research article when using this reconstruction."
 title: "MEGA clustering and local dashboard"
 type: software
+repository-code: https://github.com/HamzaAILab/MEGA-Clustering
 authors:
   - family-names: Ibrahim
     given-names: Mohamed Hamza
@@ -16,6 +17,7 @@ preferred-citation:
   journal: Data Mining and Knowledge Discovery
   year: 2021
   volume: 35
+  issue: 1
   start: 248
   end: 289
   doi: 10.1007/s10618-020-00720-w
