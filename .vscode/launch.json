@@ -1,0 +1,99 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "MEGA - Open dashboard",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [],
+      "justMyCode": true,
+      "program": "${workspaceFolder}/dashboard.py"
+    },
+    {
+      "name": "1. MEGA - Run all tests",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [],
+      "justMyCode": true,
+      "program": "${workspaceFolder}/test_pipeline.py"
+    },
+    {
+      "name": "2. MEGA - Fit karate club",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--dataset",
+        "zkc",
+        "--out",
+        "runs/fit"
+      ],
+      "justMyCode": true,
+      "module": "src.train"
+    },
+    {
+      "name": "3. MEGA - Generate figures 5-9",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--dataset",
+        "zkc",
+        "--out",
+        "runs/karate"
+      ],
+      "justMyCode": true,
+      "module": "src.evaluate"
+    },
+    {
+      "name": "4. MEGA - Fit karate club with k=2",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--dataset",
+        "zkc",
+        "--k",
+        "2",
+        "--out",
+        "runs/top2"
+      ],
+      "justMyCode": true,
+      "module": "src.train"
+    },
+    {
+      "name": "5. MEGA - Test all synthetic datasets",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [
+        "--dataset",
+        "all",
+        "--dummy",
+        "--quick",
+        "--out",
+        "runs/smoke"
+      ],
+      "justMyCode": true,
+      "module": "src.evaluate"
+    },
+    {
+      "name": "6. MEGA - Sensitivity analysis",
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "args": [],
+      "justMyCode": true,
+      "module": "src.sensitivity"
+    }
+  ]
+}
