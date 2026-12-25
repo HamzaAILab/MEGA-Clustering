@@ -1,0 +1,17 @@
+test_ap (__main__.TestPipeline.test_ap) ... ok
+test_checkpoint (__main__.TestPipeline.test_checkpoint) ... ok
+test_decode (__main__.TestPipeline.test_decode) ... ok
+test_experiments (__main__.TestPipeline.test_experiments) ... diabetes (36, 143) 106 rows 0.44 s
+har (36, 561) 106 rows 0.99 s
+wfrn (36, 24) 106 rows 0.29 s
+zkc (34, 34) 106 rows 0.32 s
+ok
+test_inputs (__main__.TestPipeline.test_inputs) ... ok
+test_metrics (__main__.TestPipeline.test_metrics) ... ok
+test_raw_loaders (__main__.TestPipeline.test_raw_loaders) ... ok
+test_updates (__main__.TestPipeline.test_updates) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 8.674s
+
+OK
