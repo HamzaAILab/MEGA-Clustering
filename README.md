@@ -16,13 +16,33 @@ The published study evaluates MEGA on four real-world datasets: Diabetes, Human 
 
 The following findings are reported in Section 4.4 of the [published article](https://doi.org/10.1007/s10618-020-00720-w). Figures 5–9 are the original figures from pages 279–282 of the article. Click any figure to view its full resolution.
 
-| Figure | Experiment | Main published finding |
-| --- | --- | --- |
-| **Figure 5**<br><a href="docs/published-figure-5.jpg"><img src="docs/published-figure-5.jpg" alt="Published Figure 5" width="450"></a> | Convergence vs. Affinity Propagation (AP) | MEGA reached stable, more accurate results within 50 iterations on Diabetes, HAR and WFRN. On ZKC, MEGA required 12 iterations versus approximately 184 for AP with damping 0.9 to reach a comparable result. |
-| **Figure 6**<br><a href="docs/published-figure-6.jpg"><img src="docs/published-figure-6.jpg" alt="Published Figure 6" width="450"></a> | Clustering accuracy across benchmark baselines | Across requested cluster counts from 2 to 10, MEGA achieved the strongest overall average F1 and NMI results on the four datasets, compared with AP, K-means++, DBSCAN, EM (GMM), agglomerative clustering, spectral clustering (NJW) and HDP. |
-| **Figure 7**<br><a href="docs/published-figure-7.jpg"><img src="docs/published-figure-7.jpg" alt="Published Figure 7" width="450"></a> | Sensitivity to similarity measures | No distance measure dominated every dataset. Euclidean distance performed slightly better on HAR and WFRN, while Jaccard distance gave the best results on Diabetes and ZKC. Cosine distance was also evaluated. |
-| **Figure 8**<br><a href="docs/published-figure-8.jpg"><img src="docs/published-figure-8.jpg" alt="Published Figure 8" width="450"></a> | Robustness to marginal initialization | Random, uniform and similarity-based initialization produced broadly comparable FMI results, suggesting robustness to initialization in the tested settings. |
-| **Figure 9**<br><a href="docs/published-figure-9.jpg"><img src="docs/published-figure-9.jpg" alt="Published Figure 9" width="450"></a> | Effect of the magnetization threshold $\delta$ | The article reports a plateau in average F1 for threshold values around 0.42–0.61 on Diabetes, HAR and WFRN, and 0.50–0.65 on ZKC. The best reported threshold across all four datasets was $\delta = 0.5$. |
+<table>
+<thead>
+<tr><th width="55%">Published figure</th><th width="45%">Experiment and main published finding</th></tr>
+</thead>
+<tbody>
+<tr>
+<td width="55%" align="center"><strong>Figure 5</strong><br><a href="docs/published-figure-5.jpg"><img src="docs/published-figure-5.jpg" alt="Published Figure 5" width="450"></a></td>
+<td width="45%" valign="top"><strong>Convergence vs. Affinity Propagation (AP)</strong><br><br>MEGA reached stable, more accurate results within 50 iterations on Diabetes, HAR and WFRN. On ZKC, MEGA required 12 iterations versus approximately 184 for AP with damping 0.9 to reach a comparable result.</td>
+</tr>
+<tr>
+<td width="55%" align="center"><strong>Figure 6</strong><br><a href="docs/published-figure-6.jpg"><img src="docs/published-figure-6.jpg" alt="Published Figure 6" width="450"></a></td>
+<td width="45%" valign="top"><strong>Clustering accuracy across benchmark baselines</strong><br><br>Across requested cluster counts from 2 to 10, MEGA achieved the strongest overall average F1 and NMI results on the four datasets, compared with AP, K-means++, DBSCAN, EM (GMM), agglomerative clustering, spectral clustering (NJW) and HDP.</td>
+</tr>
+<tr>
+<td width="55%" align="center"><strong>Figure 7</strong><br><a href="docs/published-figure-7.jpg"><img src="docs/published-figure-7.jpg" alt="Published Figure 7" width="450"></a></td>
+<td width="45%" valign="top"><strong>Sensitivity to similarity measures</strong><br><br>No distance measure dominated every dataset. Euclidean distance performed slightly better on HAR and WFRN, while Jaccard distance gave the best results on Diabetes and ZKC. Cosine distance was also evaluated.</td>
+</tr>
+<tr>
+<td width="55%" align="center"><strong>Figure 8</strong><br><a href="docs/published-figure-8.jpg"><img src="docs/published-figure-8.jpg" alt="Published Figure 8" width="450"></a></td>
+<td width="45%" valign="top"><strong>Robustness to marginal initialization</strong><br><br>Random, uniform and similarity-based initialization produced broadly comparable FMI results, suggesting robustness to initialization in the tested settings.</td>
+</tr>
+<tr>
+<td width="55%" align="center"><strong>Figure 9</strong><br><a href="docs/published-figure-9.jpg"><img src="docs/published-figure-9.jpg" alt="Published Figure 9" width="450"></a></td>
+<td width="45%" valign="top"><strong>Effect of the magnetization threshold δ</strong><br><br>The article reports a plateau in average F1 for threshold values around 0.42–0.61 on Diabetes, HAR and WFRN, and 0.50–0.65 on ZKC. The best reported threshold across all four datasets was δ = 0.5.</td>
+</tr>
+</tbody>
+</table>
 
 These findings describe the original published experiments. This repository contains a reconstructed implementation, not the recovered original source code; its computed scores and regenerated figures may differ from the paper. See [reproducibility notes](docs/REPRODUCIBILITY.md) and [methodology blueprint](BLUEPRINT.md) for data provenance, implementation choices, verification and experimental commands.
 
